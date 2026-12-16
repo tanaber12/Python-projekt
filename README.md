@@ -1,7 +1,5 @@
 # Země EU podle kvality života, stárnutí a výdajů na zdravotní péči (2024)​
 
-# Demografické stárnutí a kvalita života seniorů v zemích EU (Shluková analýza)
-
 ## O projektu
 Státy Evropské unie procházejí výraznou demografickou proměnou – prodlužuje se délka života a dochází ke stárnutí populace. Přestože tento trend postihuje celou EU, jednotlivé státy na něj nejsou stejně připravené a výrazně se liší financováním zdravotnictví i životní úrovní seniorů.
 

@@ -103,4 +103,5 @@ Státy Evropské unie procházejí výraznou demografickou proměnou: prodlužuj
     * Riziko chudoby nebo sociálního vyloučení 65+: https://ec.europa.eu/eurostat/databrowser/view/ilc_peps01n/default/table?lang=en
     * Index stáří a index ekonomické závislosti seniorů: https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table?lang=en
     * Výdaje na zdravotní péči: https://ec.europa.eu/eurostat/databrowser/view/hlth_sha11_hf/default/table?lang=en
+* Odkaz na projekt na GitHubu: https://github.com/tanaber12/Python-projekt.git
 * Při zpracování projektu byla využita umělá inteligence Claude a skript ze stránky Kaggle.
